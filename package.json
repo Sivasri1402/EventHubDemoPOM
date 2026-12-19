@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "Regression": "npx playwright test EventDemoUsefixture.spec.js",
-    "SingleRefund": "npx playwright test EventDemoInSingle.spec.js"
+    "SingleRefund": "npx playwright test EventDemoInSingle.spec.js",
+     "cucumberReg" :"npx cucumber-js features/EventHubDemo.feature --exit"
+ 
   },
   "keywords": [],
   "author": "",
