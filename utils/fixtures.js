@@ -16,7 +16,7 @@ exports.test = base.test.extend({
        /* await page.goto(`${BASE_URL}/login`)
         await page.getByPlaceholder("you@email.com").fill(username)
         await page.locator("#password").fill(password)
-        await page.locator("#login-btn").click()
+        await page.locator("#login-btn").ctyplick()
 */
         await use(page)
     },
