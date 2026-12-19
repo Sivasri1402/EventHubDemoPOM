@@ -1,0 +1,13 @@
+sivagowthi@gmail.com
+Eventcard Count is:5
+Dilli Diwali Mela
+8
+number
+TicketCount is:3
+Booking Card Details:Dilli Diwali Mela
+D
+D-2USJMR
+D
+D-2USJMR
+Dilli Diwali Mela
+Not eligible for refund. Group bookings (3 tickets) are non-refundable.

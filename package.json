@@ -1,0 +1,19 @@
+git{
+  "name": "eventdemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "Regression": "npx playwright test EventDemoUsefixture.spec.js",
+    "SingleRefund": "npx playwright test EventDemoInSingle.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0"
+  }
+}

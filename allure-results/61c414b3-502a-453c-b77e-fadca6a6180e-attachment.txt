@@ -1,0 +1,12 @@
+Booking Card Details:GirlsEvent
+G
+G-UBISBY
+G
+Booking Card Details:GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent,GirlsEvent
+Bookingcard count is :9
+****
+G-UBISBY
+GirlsEvent
+G-UBISBY
+GirlsEvent
+Not eligible for refund. Group bookings (2 tickets) are non-refundable.
